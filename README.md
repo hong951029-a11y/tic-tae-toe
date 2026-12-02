@@ -10,16 +10,6 @@
 - 勝場統計、勝利連線動畫、重新開始。
 - 音效由 Web Audio API 即時合成，不需要外部音檔或套件。
 
-## 本機執行
-解壓縮後，以瀏覽器開啟 `index.html`。
-
-## GitHub Pages
-1. 建立 Public repository，例如 `tic-tac-toe`。
-2. 上傳四個專案檔案至 repository 根目錄。
-3. Settings → Pages → Source 選 Deploy from a branch。
-4. Branch 選 main，資料夾選 /(root)，按 Save。
-5. 部署完成後網址通常為 `https://你的帳號.github.io/tic-tac-toe/`。
-
 ## 音訊提醒
 瀏覽器會限制未經互動的自動播放，因此請點擊「音樂：關」啟動背景音樂。背景音樂與音效均由 Web Audio API 即時產生。
 
