@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8-Bit Tic Tac Toe｜不敗挑戰</title><link rel="stylesheet" href="style.css">
+</head><body data-theme="dark"><main class="shell">
+<header><h1>TIC <i>✦</i> TAC <i>✦</i> TOE</h1><p class="sub">挑戰不敗電腦，看看你能否逼出平手！</p></header>
+<section class="toolbar">
+<div class="setting"><small>THEME</small><button class="pixel small" id="themeToggle">☀ 淺色模式</button></div>
+<div class="setting"><small>CHESS</small><select class="pixel small" id="symbolMode"><option value="xo">經典 X / O</option><option value="general">象棋 將 / 帥</option><option value="circles">紅圈 / 藍圈</option></select></div>
+<div class="setting"><small>MUSIC</small><button class="pixel small" id="musicToggle" aria-pressed="false">♫ 音樂：關</button></div>
+<div class="setting"><small>SFX</small><button class="pixel small" id="moveSoundToggle" aria-pressed="true">♪ 落子音效：開</button></div>
+</section>
+<section class="status"><span><b class="dot"></b><span id="status">你的回合 — 請下 X</span></span><span id="legend"><b class="px">X</b> 玩家 <b class="po">O</b> 電腦</span></section>
+<section class="board-wrap"><div class="board" id="board">
+<button class="cell" data-index="0" aria-label="第1格"></button><button class="cell" data-index="1" aria-label="第2格"></button><button class="cell" data-index="2" aria-label="第3格"></button>
+<button class="cell" data-index="3" aria-label="第4格"></button><button class="cell" data-index="4" aria-label="第5格"></button><button class="cell" data-index="5" aria-label="第6格"></button>
+<button class="cell" data-index="6" aria-label="第7格"></button><button class="cell" data-index="7" aria-label="第8格"></button><button class="cell" data-index="8" aria-label="第9格"></button><div class="win-line" id="winLine"></div>
+</div></section>
+<div class="message" id="message">你先手，試著戰勝 AI！</div>
+<section class="quote" id="quotePanel" hidden><small id="quoteLabel">PIXEL WISDOM</small><p id="quoteText"></p></section>
+<button class="pixel restart" id="restart">↻ 重新開始</button>
+<section class="scores">
+<div class="score"><b id="playerScoreSymbol">X</b><small>玩家勝場</small><strong id="playerScore">0</strong></div>
+<div class="score"><b>＝</b><small>平手</small><strong id="drawScore">0</strong></div>
+<div class="score"><b id="aiScoreSymbol">O</b><small>電腦勝場</small><strong id="computerScore">0</strong></div>
+</section><footer>INSERT COIN? NO — JUST PLAY! · POWERED BY MINIMAX AI</footer>
+</main><script src="script.js"></script></body></html>
